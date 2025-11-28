@@ -1,0 +1,61 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 27 de nov. de 2025, 21:17:21
+    Author     : Claudinha
+*/
+
+:root {
+    /* Paleta principal */
+    --bg-dark: #0f0f0f;
+    --bg-card: #1a1a1a;
+    --bg-hover: #222;
+
+    --text-primary: #ffffff;
+    --text-secondary: #c5c5c5;
+
+    --accent: #e63946;
+    --accent-hover: #c62835;
+
+    /* Borda e detalhes */
+    --border-color: #2a2a2a;
+    --radius: 8px;
+
+    /* Espaçamentos padrão */
+    --padding: 1rem;
+    --margin: 1rem;
+
+    /* Sombra padrão */
+    --shadow: 0 0 20px rgba(0,0,0,0.35);
+
+    /* Fonte global */
+    --font-main: "Inter", sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: var(--font-main);
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+input, select, textarea {
+    background: var(--bg-card);
+    color: var(--text-primary);
+    padding: .8rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+}
+
+button {
+    padding: .8rem 1.2rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 600;
+}

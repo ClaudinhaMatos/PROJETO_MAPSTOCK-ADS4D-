@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Estoque</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../css/pages/home.css"/>
+        <style>
+            main {
+                margin-left: 280px; /* distância do sidebar */
+            }
+            main iframe {
+                width: 75%;
+                height: 100vh; /* opcional, ajusta a altura */
+                border: none;
+            }
+        </style>
+    </head>
+    <body>
+       <nav class="Menu-Secundario">
+            <a href="WEB-INF/views/material/cadastrarMaterial.jsp" target="centro2">Cadastrar</a>
+            <a href="WEB-INF/views/material/editarMaterial.jsp" target="centro2">Editar</a>
+            <a href="WEB-INF/views/material/excluirMaterial.jsp" target="centro2">Excluir</a>
+            <a href="WEB-INF/views/material/listarMateriais.jsp" target="centro2">Materiais Cadastrados</a>
+        </nav>
+        <main>
+            <iframe src="apresentacao2.html" name="centro2"></iframe>
+        </main>
+        
+    </body>
+</html>

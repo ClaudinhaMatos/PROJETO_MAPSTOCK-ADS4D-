@@ -1,0 +1,83 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 27 de nov. de 2025, 21:17:32
+    Author     : Claudinha
+*/
+
+/* BOTÃO PADRÃO */
+.btn {
+    background: var(--accent);
+    color: white;
+    border-radius: var(--radius);
+    padding: .8rem 1.4rem;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.btn:hover {
+    background: var(--accent-hover);
+}
+
+/* CARD PADRÃO */
+.card {
+    background: var(--bg-card);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+}
+
+/* TABELAS */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    background: var(--bg-card);
+    padding: .8rem;
+    text-align: left;
+    border-bottom: 2px solid var(--accent);
+}
+
+.table td {
+    padding: .8rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table tr:hover {
+    background: var(--bg-hover);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: #141414;
+    height: 100vh;
+    border-right: 1px solid var(--border-color);
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.sidebar a {
+    display: block;
+    padding: 1rem;
+    color: var(--text-secondary);
+    transition: .2s;
+}
+
+.sidebar a:hover {
+    background: var(--bg-hover);
+    color: white;
+}
+
+/* HEADER */
+.header {
+    background: #141414;
+    padding: 1rem;
+    border-bottom: 1px solid var(--border-color);
+}

@@ -1,0 +1,38 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 27 de nov. de 2025, 21:17:07
+    Author     : Claudinha
+*/
+
+/* Remove margens e espaçamentos padrões */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Remove decorações padrão */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Remove bullets */
+ul, li {
+    list-style: none;
+}
+
+/* Melhora renderização do texto */
+body {
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Remove borda azul em inputs no chrome */
+input, button {
+    font-family: inherit;
+    outline: none;
+    border: none;
+}

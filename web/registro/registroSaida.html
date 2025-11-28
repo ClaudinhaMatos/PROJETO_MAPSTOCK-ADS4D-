@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Saída</title>
+    <link rel="stylesheet" href="../css/pages/home.css"/>
+    <link rel="stylesheet" href="../css/pages/registro_saida.css"/>
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Registro de Saída de Materiais</h2>
+
+    <form action="../registro_saida.jsp" method="post">
+
+        <label>Data da Retirada:</label>
+        <input type="date" name="data_retirada" required>
+
+        <table>
+            <tr>
+                <th>Material</th>
+                <th>Quantidade Retirada</th>
+            </tr>
+
+            <%@page import="model.Material"%>
+            <%@page import="model.DAO.MaterialDAO"%>
+            <%@page import="java.util.List"%>
+
+            <%
+                MaterialDAO dao = new MaterialDAO();
+                List<Material> lista = dao.listar();
+
+                if (lista != null) {
+                    for (Material m : lista) {
+            %>
+
+            <tr>
+                <td><%= m.getNome() %></td>
+                <td>
+                    <input type="number" name="qtd_<%= m.getId() %>" min="0">
+                </td>
+            </tr>
+
+            <%      }
+                }
+            %>
+
+        </table>
+
+        <button class="btn" type="submit">Registrar Saída</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
